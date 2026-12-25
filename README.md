@@ -1,1 +1,1 @@
-# angularlearning
+# angular-complete-guide-course-resources
